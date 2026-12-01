@@ -230,4 +230,100 @@ A Community Cloud is a cloud environment shared by Multiple organizations that h
 | Scalability | Very High            | Limited                    | High                      | Limited to Community    |
 | Security    | Moderate             | High                       | High (if well maintained) | High (within Community) |
 
+<br>
+<br>
 
+# Cloud Computing Infrastructure Management (CIM)
+
+CIM is the process of monitoring, controlling and maintaining cloud computing resources such as servers, storages, networks and virtual machines to ensure that cloud services operate efficiently. 
+
+It helps organizations manage their cloud infrastructure, allocate resources according to the requirement, maintain security and reduce operational cost.
+
+## <strong>Components of CIM </strong>
+### 1. Compute Resource Management: 
+* It deals with managing computing resources such as physical servers, VMs and processing power. 
+* It ensures that sufficient computing resources are available to run application. 
+* Containers and container orchestration environments like Docker, Kubernets etc. 
+* Resources can be allocated, scaled up or down and released based on application load and performance needs. 
+
+### 2. Storage Resource Management: 
+* It deals with managing storage resources used to store files, databases, and application data. 
+* It ensures that data is stored securely and can be accessed whenever required. 
+* It also involves backups, recovery and stroage allocations. 
+* Storage services offer high availability, durability, scalability and various access models (block, file, object storage).
+
+### 3. Networing Resource Management: 
+* It manages network connections and communication between cloud resources.
+* It ensures reliable data transfer between servers, applications and users. 
+* It also handles network configuration, traffic management, and connectivity. 
+
+### 4. Virtualization Management
+* It manages VMs and Virtualized resources created using physical hardware.
+* It allows multiple VMs to operate on a single server. 
+* It helps improve hardware utilization and resource sharing. 
+
+## Major Functions of CIM
+* Resource Provisioning
+* Monitoring and Performance Management
+* Load Balancing
+* Auto Scaling
+* Security and Access Control
+* Backup and Disaster Recovery
+* Cost Management
+
+<br>
+<br>
+
+
+# Challenges and Risks in Cloud Computing
+## Major Challenges in Cloud computing: 
+* Security: Unauthorized access, data breaches, account compromises and malicious activities
+* Privacy: Student sensitive information, Business info, Financial info etc.
+* Availability: Client -> Cloud Service -> Application data
+* Performance: How fast the application on the cloud is.
+* Cost Management: Compute usage, Storage usage, Network usage, Idle resources.
+* Cloud Migration
+
+## Cloud adoption risk analysis
+Before adopting cloud computing, an organization should consider: 
+
+security -> privacy -> cost -> performance -> availability -> compliance -> vendor dependency
+
+<br>
+<br>
+
+# Broad Approaches to Migrating Into Cloud
+
+Cloud migration is the process of moving application data, computing resources or IT workloads from an existing local environment to cloud environment. This includes: Application, database, servers, and storage.
+
+## Why Organizations Migrate to Cloud?
+* Scalability
+* Reduced Infrastructure Management
+* Faster Deployment
+* Access to Cloud services and features
+* Reduced Costs
+* Improved Availability
+
+## Broad Approaches to Cloud Migration.
+* <strong>Move With Minimal Changes:</strong> Lift and Shift to cloud with little or no modifications
+* <strong>Modify and Move:</strong> Make some changes to application before migration
+* <strong>Redesign/Rebuild:</strong> Redesign the application for cloud-native architecture.
+* <strong>Replace with Cloud service:</strong> Replace with a cloud based SaaS or Managed service/
+* <strong>Retain:</strong> Keep the application on premises if migration is not suitable.
+
+## Seven-Step Model of Migration into a Cloud
+
+### 1. <strong>Access</strong>
+* Identify Existing applications, servers, databases, storages and networks. 
+### 2. <strong>Analyze</strong>
+* Analyze Dependencies, resource needs, performance, security and migration suitability.
+### 3. <strong>Plan</strong>
+* Develop Migration Plan, timeline, resource plan, backup strategy and risk plan.
+### 4. <strong>Select</strong>
+* Select cloud model, service model, and appropiate cloud services (computer, storage, databases)
+### 5. <strong>Prepare</strong> 
+* Prepare cloud environment: Accounts, Networks, Security, Storage and access.
+### 6. <strong>Migrate</strong> 
+* Migrate application, database, data and configuration to the cloud
+### 7. <strong>Validate and Optimize</strong>
+* Test Functionality, Performance, Security, and Data. Optimize resources and costs. 
